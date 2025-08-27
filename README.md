@@ -13,6 +13,6 @@ Experience random events like scandals, disasters, and booms that affect your po
 
 Compete against rival parties.
 
-Save and load your progress in up to three slots.
+Save and load your progress.
 
 Visual feedback with approval rating graphs and recent event logs.
