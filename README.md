@@ -1,18 +1,23 @@
-# Japan-PM-Sim
+# Japan PM Simulator
 
-Japan Prime Minister Simulator
-A desktop simulation game where you play as the Prime Minister of Japan, making policy decisions, managing approval ratings, and reacting to random national events. The game features a graphical user interface (GUI) built with Tkinter and visualizes your approval rating over time with Matplotlib.
+A desktop simulation game where you play Japan's Prime Minister: make policy decisions, manage approval ratings and react to random national events. The interface is built with Tkinter, and approval is charted over time with Matplotlib.
 
-Features
+This is the original single-file version. A modular rewrite is in [Japan-PM-Sim-Modular](https://github.com/SarthakDT/Japan-PM-Sim-Modular).
 
-Manage 47 Japanese prefectures, each with unique populations and stats.
+## Features
 
-Implement policies in Economy, Unemployment, Environment, and Welfare.
+- 47 prefectures, each with its own population and statistics
+- Policies on the economy, unemployment, environment and welfare
+- Random events such as scandals, disasters and booms
+- Rival parties
+- Save and load
+- Approval graphs and an event log
 
-Experience random events like scandals, disasters, and booms that affect your popularity.
+## Run it
 
-Compete against rival parties.
+```bash
+pip install matplotlib numpy
+python simulator.py
+```
 
-Save and load your progress.
-
-Visual feedback with approval rating graphs and recent event logs.
+Tkinter must be available (it ships with most Python installers).
